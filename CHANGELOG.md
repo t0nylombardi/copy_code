@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 
 The format is based on Keep a Changelog, and this project adheres to SemVer.
 
+## [0.6.1] - 2026-12-04
+### Fixed
+- Align the gem version with the GitHub release tag.
+
 ## [0.5.0] - 2026-01-12
 ### Added
 - CLI flag `-o/--output-path` to control where text output is written.

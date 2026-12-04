@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    copy_code (0.5.0)
+    copy_code (0.6.1)
 
 GEM
   remote: https://rubygems.org/
